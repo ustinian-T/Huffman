@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="Win32" />
+  </Configurations>
+  <Project Path="Huffman1.vcxproj" Id="07afb8d6-af88-492b-9c01-87fbc0412cbf" />
+</Solution>
